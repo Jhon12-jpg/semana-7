@@ -1,0 +1,5 @@
+Cuando se realiza una solicitud GET a la ruta /reportes, el servidor devuelve la lista de reportes que han sido registrados previamente mediante solicitudes POST.
+
+Cada vez que se envía un nuevo reporte, este se guarda en un array en memoria, por lo que al consultar nuevamente la ruta GET, aparecen todos los reportes registrados.
+
+Sin embargo, si el servidor se reinicia, los datos se eliminan porque solo se almacenan temporalmente en memoria.
